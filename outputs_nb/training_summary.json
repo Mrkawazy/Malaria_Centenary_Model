@@ -1,0 +1,33 @@
+{
+  "cases": {
+    "winner_model": "GBR_log1p",
+    "winner_params": {
+      "model__regressor__learning_rate": 0.03,
+      "model__regressor__max_depth": 2,
+      "model__regressor__n_estimators": 600,
+      "model__regressor__subsample": 1.0
+    },
+    "scores": {
+      "WAPE": 0.5172738655657034,
+      "SMAPE": 0.9104013966488628,
+      "RMSE": 18.892910126738524
+    }
+  },
+  "deaths": {
+    "winner_classifier": "LogisticRegression",
+    "winner_regressor": "GBR_log1p",
+    "clf_params": {
+      "model__C": 1.0
+    },
+    "reg_params": {
+      "model__regressor__learning_rate": 0.03,
+      "model__regressor__max_depth": 3,
+      "model__regressor__n_estimators": 600,
+      "model__regressor__subsample": 0.9
+    },
+    "scores": {
+      "RMSE": 0.1208443760237316,
+      "AUC": 0.8655357133428544
+    }
+  }
+}
